@@ -288,7 +288,7 @@
       </div>
       <div class="rel-acts">
         <button id="likeHeadMark" onclick="markLimit('like')" title="今の時間で解除を記録（2回タップ）">⏰</button>
-        <button onclick="calManualRel('like')" title="解除の時間をカレンダー登録">📅</button>
+        <button onclick="calManualRel('like')" title="解除の時間をリマインダーに登録">🔔</button>
       </div>
     </div>
     <div class="rel-item">
@@ -299,7 +299,7 @@
       </div>
       <div class="rel-acts">
         <button id="followHeadMark" onclick="markLimit('follow')" title="今の時間で解除を記録（2回タップ）">⏰</button>
-        <button onclick="calManualRel('follow')" title="解除の時間をカレンダー登録">📅</button>
+        <button onclick="calManualRel('follow')" title="解除の時間をリマインダーに登録">🔔</button>
       </div>
     </div>
   </div>
@@ -417,21 +417,20 @@
     </div>
   </div>
 
-  <!-- 設定（カレンダー） -->
+  <!-- 設定（リマインダー通知） -->
   <div class="card">
-    <div class="card-head"><span class="emoji">📅</span><span class="title">カレンダー通知</span></div>
+    <div class="card-head"><span class="emoji">🔔</span><span class="title">リマインダー通知</span></div>
     <div class="notice">
-      開始すると、各カードに <b>「📅 カレンダーに追加」</b> ボタンが出ます。タップ→「追加」を押すと解除時刻のアラームがカレンダーに入り、<b style="color:var(--rakuten)">アプリを閉じていても解除時刻に通知</b>が鳴ります。<br>
-      ※予定には<b>解除時刻ぴったりに鳴る通知が最初から入っています</b>（設定変更ふよう）。<br>
+      <b>🔔 の付いたボタン</b>を押すと、iPhoneのショートカット<b>「ROOM通知」</b>が動き、解除時刻の通知が<b>リマインダー</b>に入ります。<b style="color:var(--rakuten)">アプリを閉じていても通知</b>が鳴ります。カレンダーには何も入れません。<br>
+      ※通知は分単位です（秒は切り上げ）。<br>
       <br>
       <b style="color:var(--bad)">鳴らないときの確認</b><br>
-      ① <b>集中モードでカレンダー通知が消えます</b>。iPhoneの 設定 → 集中モード → 睡眠／おやすみモード → 「通知を許可」→ App → <b>カレンダー を追加</b>してください。朝7時台に鳴らない原因はほぼこれです。<br>
-      ② 未登録があると画面いちばん上に<b>赤いバナー</b>が出ます。出ているうちは鳴りません。<br>
-      ③ 「今日の解除予定」の <b>📅まとめて登録</b> なら、その日の解除ぶんが1タップで全部入ります。1時間ごとの解除は開始した時にしか分からないので、開始のたびに出るオレンジのうながしから追加してください。
+      ① iPhoneに<b>「ROOM通知」</b>という名前のショートカットがあるか。<br>
+      ② <b>集中モード</b>で消えていないか。設定 → 集中モード → 睡眠／おやすみモード → 「通知を許可」→ App → <b>リマインダー を追加</b>。
     </div>
     <label class="cal-toggle">
       <input type="checkbox" id="calToggle" onchange="toggleCal(this)">
-      <span>「開始」を押した瞬間に自動で.icsを追加する（上級者向け／通常はボタン操作でOK）</span>
+      <span>「開始」を押した瞬間に自動でリマインダーに入れる（ショートカットのアプリに画面が切り替わります）</span>
     </label>
   </div>
 
@@ -465,7 +464,7 @@ const CFG = {
   follow: { counts:[100,100,100,100,100,100,100,100], spareCap:100, emoji:"👥", name:"フォロー", color:"--follow" }
 };
 const KEY="rakuten_room_counter_v3";
-const APP_VERSION="2026-11-15（フォロワー数に日曜からの増えを表示）／2026-11-04（いいね・フォローは開始時刻の記録だけ・回数は数えない）／2026-11-01（実際にしたいいね🫶ともらったいいね💗を日別に自動表示）／2026-10-24（いいね3回目のあとはいいね解除の時刻と残りを表示／解除予定の⬜は押した瞬間から24時間を秒まで・早く押しても今の回の記録は消さない）／2026-10-23（いいねの24時間は解除予定を押した時刻から・秒まで表示／解除を押しても1回目は自動で始めない／上の❤️👥ボタンで開始できるように／いいね3回目の行は24時間の解除を表示／いいね＝開始は記録だけ・終了で300/300/200／フォロー＝開始だけで100／半分と残りのボタンを廃止／いいねの開始時刻を秒まで表示／0時のフォロー・フォロワー数を自動入力／その日の投稿数を投稿台帳から自動入力）／2026-09-18（いいね解除の時刻を秒まで表示・修正入力も秒対応）／2026-09-16（いいねの24時間の残りを秒まで表示）／2026-08-23（本日終了を2回タップ式に／前日の本日終了は自動で解く／押せない理由と取り消しボタンを表示／いいねを300・300・200に）";
+const APP_VERSION="2026-12-03（通知をカレンダーからリマインダーに変更・ショートカット「ROOM通知」を使う）／2026-11-15（フォロワー数に日曜からの増えを表示）／2026-11-04（いいね・フォローは開始時刻の記録だけ・回数は数えない）／2026-11-01（実際にしたいいね🫶ともらったいいね💗を日別に自動表示）／2026-10-24（いいね3回目のあとはいいね解除の時刻と残りを表示／解除予定の⬜は押した瞬間から24時間を秒まで・早く押しても今の回の記録は消さない）／2026-10-23（いいねの24時間は解除予定を押した時刻から・秒まで表示／解除を押しても1回目は自動で始めない／上の❤️👥ボタンで開始できるように／いいね3回目の行は24時間の解除を表示／いいね＝開始は記録だけ・終了で300/300/200／フォロー＝開始だけで100／半分と残りのボタンを廃止／いいねの開始時刻を秒まで表示／0時のフォロー・フォロワー数を自動入力／その日の投稿数を投稿台帳から自動入力）／2026-09-18（いいね解除の時刻を秒まで表示・修正入力も秒対応）／2026-09-16（いいねの24時間の残りを秒まで表示）／2026-08-23（本日終了を2回タップ式に／前日の本日終了は自動で解く／押せない理由と取り消しボタンを表示／いいねを300・300・200に）";
 
 function migrate(s){
   ["like","follow"].forEach(w=>{ if(s[w]&&s[w].stages) s[w].stages.forEach(x=>{
@@ -680,7 +679,7 @@ function press(which){
   recordStage(which, stg, dateKey(now), c);
   askNotify(true);
   save(); render();
-  if(calEnabled) registerStageAlarm(which, st.stages.length-1);
+  if(remindAuto) registerStageAlarm(which, st.stages.length-1);
   toast(cfg.emoji+" "+standardDone(which)+"回目スタート "+relHm(which, now)+"。解除は "+relHm(which, now+HOUR));
 }
 function pressSpare(which){
@@ -697,7 +696,7 @@ function pressSpare(which){
   recordStage(which, stg, dateKey(now), c);
   askNotify(true);
   save(); render();
-  if(calEnabled) registerStageAlarm(which, st.stages.length-1);
+  if(remindAuto) registerStageAlarm(which, st.stages.length-1);
   toast(cfg.emoji+" 予備をスタート。解除は "+relHm(which, now+HOUR));
 }
 function editStartTime(which,i){
@@ -719,7 +718,7 @@ function editStartTime(which,i){
   st.firstTs=Math.min.apply(null, st.stages.map(x=>x.startTs));   // リセット起点も追従
   if(wasLinked){ state.manualRel[which]={markTs:ts, notified:Date.now()>=ts+DAY}; }
   save(); render();
-  toast("開始 "+relHm(which, ts)+" → 解除 "+relHm(which, ts+HOUR)+" に修正しました"+(wasLinked?"（解除の時間も同じ "+hm(ts)+" に）":"")+"。カレンダーは📅で登録し直してください");
+  toast("開始 "+relHm(which, ts)+" → 解除 "+relHm(which, ts+HOUR)+" に修正しました"+(wasLinked?"（解除の時間も同じ "+hm(ts)+" に）":"")+"。通知は🔔で登録し直してください（古い通知はリマインダーで消してください）");
 }
 // 「解除の時間」と同時刻で始まった1回目か（＝2つが連動している状態か）
 function linkedFirst(which,i){
@@ -802,8 +801,8 @@ function endDay(which){
   }
   endArm[which]=0;
   st.ended=true; st.endedKey=todayKey(); save(); render();
-  registerReset(which);   // 翌日の解除（リセット）時刻をカレンダー登録
-  toast("本日終了。翌日の解除をカレンダーに登録します");
+  registerReset(which);   // 翌日の解除（リセット）時刻をリマインダーに登録
+  toast("本日終了。翌日の解除をリマインダーに登録します");
 }
 function bumpDaily(field,ts,d){ bumpDailyByKey(field, dateKey(ts), d); }
 function bumpDailyByKey(field,k,d){
@@ -902,9 +901,9 @@ function planEdit(which,id){
   const p=planOf(which), it=p.items.find(x=>x.id===id); if(!it) return;
   const t=parseHM(prompt("この予定の時刻（例 12:00）", it.hm)||"");
   if(!t){ toast("時刻の形式が読めませんでした（例 12:00）"); return; }
-  it.hm=t; it.cal=false; it.dueTs=null;   // 時刻が変わったらカレンダーは入れ直し
+  it.hm=t; it.cal=false; it.dueTs=null;   // 時刻が変わったら通知は入れ直し
   sortPlan(p); save(); render();
-  toast("予定を "+t+" に直しました（📅は入れ直してください）");
+  toast("予定を "+t+" に直しました（🔔は入れ直してください）");
 }
 function planDel(which,id){
   const p=planOf(which);
@@ -919,7 +918,7 @@ function planCheck(which,id){
   it.pressedTs=planTs(it.hm); save(); render();
   toast(it.hm+" に押したことにしました（回数は変わりません）");
 }
-// 未到来の予定をまとめて1枚の.icsにする。今日ぶんが全部過ぎていたら明日の見込みを出す
+// 未到来の予定をまとめてリマインダーに入れる。今日ぶんが全部過ぎていたら明日の見込みを出す
 function planRegisterAll(which){
   const p=planOf(which), now=Date.now(), cfg=CFG[which];
   let rows=[], tomorrow=false;
@@ -930,15 +929,11 @@ function planRegisterAll(which){
     p.items.forEach(it=>{ rows.push({it, t:(it.pressedTs!=null ? it.pressedTs+DAY : planTs(it.hm)+DAY)}); });
   }
   if(rows.length===0){ toast("先に「＋予定を追加」で時刻を入れてください"); return; }
-  const evs=rows.map(r=>({
-    uid:"rrc-plan-"+dateKey(r.t)+"-"+which+"-"+hm(r.t).replace(":","")+"@rakuten-room",
-    title:`${cfg.emoji} ${cfg.name} 解除！また活動できます`,
-    whenMs:r.t, desc:"楽天ROOM 活動カウンター（解除予定）"
-  }));
-  downloadICSMulti(evs, "解除予定");
+  const evs=rows.map(r=>({title:`${cfg.emoji} ${cfg.name} 解除！また活動できます`, whenMs:r.t}));
+  sendReminders(evs);
   if(!tomorrow) rows.forEach(r=>{ r.it.cal=true; });
   save(); render();
-  toast("📅 "+(tomorrow?"明日":"今日")+"の解除 "+evs.length+"件をカレンダーに登録");
+  toast("🔔 "+(tomorrow?"明日":"今日")+"の解除 "+evs.length+"件をリマインダーに登録");
 }
 
 // 解除ボタン。idは押した予定の行（ヘッダーの⏰など指定なしなら次の未チェックの予定）
@@ -970,8 +965,8 @@ function doMarkLimit(which, markTs, id){
   if(it) it.pressedTs=markTs; else it=planRecordPress(which, markTs);
   // 押した瞬間に「24時間後」のアラームを出す（別途📅を押さなくていい）
   it.cal=true;
-  downloadICS(`${cfg.emoji} ${cfg.name} 解除！また活動できます`, markTs+DAY, "楽天ROOM 活動カウンター", "解除アラーム");
-  const calNote="／📅 明日 "+relHm(which, markTs+DAY)+" の通知を登録（カレンダーで「追加」を押してください）";
+  sendReminder(`${cfg.emoji} ${cfg.name} 解除！また活動できます`, markTs+DAY);
+  const calNote="／🔔 明日 "+relHm(which, markTs+DAY)+" の通知をリマインダーに登録";
   if(isFirst){
     state.manualRel[which]={markTs, notified:false};
     // いいねは予定より早く押しても、続いている回の記録は消さない（その回はもとのいいね解除で終わる）
@@ -1033,8 +1028,8 @@ function editManualRel(which){
 function calManualRel(which){
   const ts=manualNotifyTs(which);
   if(ts==null){ toast("先に「解除の時間を記録」を押してください"); return; }
-  downloadICS(`${CFG[which].emoji} ${CFG[which].name} 解除！また活動できます`, ts, "楽天ROOM 活動カウンター", "解除アラーム");
-  toast("📅 翌日 "+relHm(which, ts)+" の解除通知をカレンダーに登録");
+  sendReminder(`${CFG[which].emoji} ${CFG[which].name} 解除！また活動できます`, ts);
+  toast("🔔 翌日 "+relHm(which, ts)+" の解除通知をリマインダーに登録");
 }
 function renderManualRel(which){
   const info=document.getElementById(which+"RelInfo");
@@ -1053,7 +1048,7 @@ function renderManualRel(which){
     `<div class="sub">${sub}</div>`+
     `<div class="rel-big-btns">`+
       `<button class="rbtn edit" onclick="editManualRel('${which}')">✏️ 修正</button>`+
-      `<button class="rbtn cal" onclick="calManualRel('${which}')">📅 通知登録</button>`+
+      `<button class="rbtn cal" onclick="calManualRel('${which}')">🔔 通知登録</button>`+
       `<button class="rbtn clr" onclick="clearManualRel('${which}')">✕ 消す</button>`+
     `</div>`;
 }
@@ -1099,9 +1094,9 @@ function renderRelPlan(which){
           ? (now<r24
               ? `押した ${hms(it.pressedTs)} → 🔁24h解除 ${relDayHm(r24, which)}（あと ${countdown24(which, r24-now)}）`
               : `押した ${hms(it.pressedTs)} → ✅ 24時間経過（${relDayHm(r24, which)}）`)
-          : `押した ${relHm(which, it.pressedTs)} ・📅明日 ${relHm(which, it.pressedTs)} に通知`)
+          : `押した ${relHm(which, it.pressedTs)} ・🔔明日 ${relHm(which, it.pressedTs)} に通知`)
       : miss ? `未（${dur(now-t)}すぎ）`
-      : `あと ${countdown24(which, t-now)}${it.cal?" ・📅登録済み":""}`;
+      : `あと ${countdown24(which, t-now)}${it.cal?" ・🔔登録済み":""}`;
     h+=`<div class="plan-row ${done?"done":miss?"miss":""}">`+
        `<button class="chk" onclick="planCheck('${which}','${it.id}')" title="${done?"チェックを外す":"押したことにする"}">${done?"✅":miss?"⚠️":"⬜"}</button>`+
        `<span class="pt">${it.hm}</span>`+
@@ -1111,23 +1106,23 @@ function renderRelPlan(which){
        `</div>`;
   });
   const pend=p.items.filter(it=>it.pressedTs==null && planTs(it.hm)>now);
-  const regLbl = pend.length ? `📅 まとめて登録（${pend.length}件）` : `📅 明日ぶんを登録`;
+  const regLbl = pend.length ? `🔔 まとめて登録（${pend.length}件）` : `🔔 明日ぶんを登録`;
   h+=`<div class="plan-btns">`+
      `<button onclick="planAdd('${which}')">＋ 予定を追加</button>`+
      `<button class="reg" onclick="planRegisterAll('${which}')">${regLbl}</button>`+
      `</div>`;
   box.innerHTML=h;
 }
-// 実施中なのにカレンダー未登録のとき、追加するまで消えないうながし
+// 実施中なのに通知が未登録のとき、追加するまで消えないうながし
 function renderCalNudge(which){
   const el=document.getElementById(which+"CalNudge");
   if(!el) return;
   const st=state[which], now=Date.now(), s=st.stages[st.stages.length-1];
   if(!s || now>=s.releaseTs || s.cal || s.calLater){ el.style.display="none"; el.innerHTML=""; return; }
   el.style.display="block";
-  el.innerHTML=`<div class="cn-t">⏰ ${hm(s.releaseTs)} の解除がカレンダー未登録です（このままだとアプリを閉じている間は鳴りません）</div>`+
+  el.innerHTML=`<div class="cn-t">⏰ ${hm(s.releaseTs)} の解除の通知が未登録です（このままだとアプリを閉じている間は鳴りません）</div>`+
     `<div class="cn-btns">`+
-    `<button class="cn-add" onclick="reRegisterStage('${which}',${st.stages.length-1})">📅 カレンダーに追加</button>`+
+    `<button class="cn-add" onclick="reRegisterStage('${which}',${st.stages.length-1})">🔔 リマインダーに追加</button>`+
     `<button class="cn-later" onclick="calLater('${which}')">あとで</button>`+
     `</div>`;
 }
@@ -1146,59 +1141,30 @@ function renderCalAlert(){
   });
   if(parts.length===0){ el.style.display="none"; el.innerHTML=""; return; }
   el.style.display="flex";
-  el.innerHTML=`<span>⏰ カレンダー未登録：${parts.map(x=>x.txt).join(" ／ ")}</span>`+
-    `<button onclick="${parts[0].act}">📅 登録</button>`;
+  el.innerHTML=`<span>⏰ 通知が未登録：${parts.map(x=>x.txt).join(" ／ ")}</span>`+
+    `<button onclick="${parts[0].act}">🔔 登録</button>`;
 }
 
-/* ---------- カレンダー連携（閉じてても通知） ---------- */
-let calEnabled = localStorage.getItem("rrc_cal")==="on";
-function icsTime(ms){
-  const d=new Date(ms),p=n=>String(n).padStart(2,"0");
-  return d.getUTCFullYear()+p(d.getUTCMonth()+1)+p(d.getUTCDate())+"T"+p(d.getUTCHours())+p(d.getUTCMinutes())+p(d.getUTCSeconds())+"Z";
-}
-function makeICS(title,whenMs,desc){
-  const uid="rrc-"+whenMs+"-"+Math.random().toString(36).slice(2)+"@rakuten-room";
-  return [
-    "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//RakutenRoomCounter//JP","CALSCALE:GREGORIAN","METHOD:PUBLISH",
-    "BEGIN:VEVENT","UID:"+uid,"DTSTAMP:"+icsTime(Date.now()),
-    "DTSTART:"+icsTime(whenMs),"DTEND:"+icsTime(whenMs+5*60000),
-    "SUMMARY:"+title,"DESCRIPTION:"+(desc||"楽天ROOM 活動カウンター"),
-    "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+title,"TRIGGER:-PT0M","REPEAT:3","DURATION:PT5M","END:VALARM",
-    "END:VEVENT","END:VCALENDAR"
-  ].join("\r\n");
-}
-// 複数の予定を1枚にまとめた.ics（朝1タップでその日の解除通知が全部入る）
-function makeICSMulti(evs){
-  const L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//RakutenRoomCounter//JP","CALSCALE:GREGORIAN","METHOD:PUBLISH"];
-  evs.forEach(e=>{
-    L.push("BEGIN:VEVENT","UID:"+e.uid,"DTSTAMP:"+icsTime(Date.now()),
-      "DTSTART:"+icsTime(e.whenMs),"DTEND:"+icsTime(e.whenMs+5*60000),
-      "SUMMARY:"+e.title,"DESCRIPTION:"+(e.desc||"楽天ROOM 活動カウンター"),
-      "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+e.title,"TRIGGER:-PT0M","END:VALARM","END:VEVENT");
-  });
-  L.push("END:VCALENDAR");
-  return L.join("\r\n");
-}
-function downloadICSMulti(evs,fname){
-  const url=URL.createObjectURL(new Blob([makeICSMulti(evs)],{type:"text/calendar;charset=utf-8"}));
-  const a=document.createElement("a");
-  a.href=url; a.download=(fname||"解除予定")+".ics";
-  document.body.appendChild(a); a.click(); document.body.removeChild(a);
-  setTimeout(()=>URL.revokeObjectURL(url),2000);
-}
+/* ---------- リマインダー通知（閉じてても通知） ---------- */
+// カレンダー(.ics)は職場のカレンダーに入ることがあるのでやめた。
+// iPhoneのショートカット「ROOM通知」に「日時|タイトル」を1行ずつ渡し、決まったリマインダーのリストに入れる
+const SHORTCUT_NAME="ROOM通知";
+let remindAuto = localStorage.getItem("rrc_remind")==="on";
 function isIOS(){
   return /iP(hone|ad|od)/.test(navigator.userAgent) ||
          (navigator.platform==="MacIntel" && navigator.maxTouchPoints>1);
 }
-// .icsをダウンロード（PC/Android/iPhone共通・白画面にならない確実な方法）
-function downloadICS(title,whenMs,desc,fname){
-  const ics=makeICS(title,whenMs,desc);
-  const url=URL.createObjectURL(new Blob([ics],{type:"text/calendar;charset=utf-8"}));
-  const a=document.createElement("a");
-  a.href=url; a.download=(fname||"解除アラーム")+".ics";
-  document.body.appendChild(a); a.click(); document.body.removeChild(a);
-  setTimeout(()=>URL.revokeObjectURL(url),2000);
+function remindTime(ms){
+  // リマインダーは分単位。解除より早く鳴らないように秒は切り上げる
+  const d=new Date(Math.ceil(ms/60000)*60000), p=n=>String(n).padStart(2,"0");
+  return d.getFullYear()+"/"+p(d.getMonth()+1)+"/"+p(d.getDate())+" "+p(d.getHours())+":"+p(d.getMinutes());
 }
+function openURL(u){ location.href=u; }
+function sendReminders(evs){
+  const text=evs.map(e=>remindTime(e.whenMs)+"|"+e.title).join("\n");
+  openURL("shortcuts://run-shortcut?name="+encodeURIComponent(SHORTCUT_NAME)+"&input=text&text="+encodeURIComponent(text));
+}
+function sendReminder(title,whenMs){ sendReminders([{title,whenMs}]); }
 function stdPosOf(which,i){
   const stg=state[which].stages[i];
   if(stg.spare||stg.extra) return 0;
@@ -1229,8 +1195,8 @@ function registerStageAlarm(which,i){
     ev={title:alarmTitleFor(which,i), whenMs:s.releaseTs};
     msg="解除アラーム";
   }
-  downloadICS(ev.title, ev.whenMs, "楽天ROOM 活動カウンター", "解除アラーム");
-  toast("📅 "+msg+" をカレンダーに登録");
+  sendReminder(ev.title, ev.whenMs);
+  toast("🔔 "+msg+" をリマインダーに登録");
 }
 function calLater(which){
   const st=state[which], s=st.stages[st.stages.length-1];
@@ -1242,13 +1208,13 @@ function reRegisterStage(which,i){ registerStageAlarm(which,i); }
 function registerReset(which){
   const st=state[which];
   if(!st.firstTs) return;
-  downloadICS(`${CFG[which].emoji} ${CFG[which].name}解除！また活動できます`, resetTsOf(which), "楽天ROOM 活動カウンター", "リセットアラーム");
-  toast("📅 次に開始できる "+relDayHm(resetTsOf(which), which)+" をカレンダーに登録");
+  sendReminder(`${CFG[which].emoji} ${CFG[which].name}解除！また活動できます`, resetTsOf(which));
+  toast("🔔 次に開始できる "+relDayHm(resetTsOf(which), which)+" をリマインダーに登録");
 }
 function toggleCal(el){
-  calEnabled=el.checked;
-  localStorage.setItem("rrc_cal", calEnabled?"on":"off");
-  toast(calEnabled?"カレンダー登録：ON":"カレンダー登録：OFF");
+  remindAuto=el.checked;
+  localStorage.setItem("rrc_remind", remindAuto?"on":"off");
+  toast(remindAuto?"自動の通知登録：ON":"自動の通知登録：OFF");
 }
 
 /* ---------- 通知 ---------- */
@@ -1418,7 +1384,7 @@ function renderLimiter(which){
         `<button class="mini-cal" onclick="editStartTime('${which}',${i})">🕐</button>`+editBtn
       : `<span class="tail wait">⏳ あと${rt24 ? countdown24(which, relTs-now) : countdown(relTs-now)}</span>`+finBtn+
         `<button class="mini-cal" onclick="editStartTime('${which}',${i})">🕐</button>`+editBtn+
-        `<button class="mini-cal" onclick="reRegisterStage('${which}',${i})">📅</button>`;
+        `<button class="mini-cal" onclick="reRegisterStage('${which}',${i})">🔔</button>`;
     if(!released) li.className+=" active";
     if(s.spare) li.className+=" spare";
     li.innerHTML=`<span class="no">${label}</span>`+
@@ -1514,14 +1480,14 @@ function renderLimiter(which){
       `🔁 次に開始できる時間：<b>${relDayHm(resetTs, which)}</b>（あと${countdown24(which, resetTs-now)}）<br>`+
       `▶️ その時間になると「1回目」から再開できます`+
       ((!spUsed && !st.ended)?`<br><span style="color:var(--muted)">※予備はまだ使えます</span>`:``)+
-      `<br><button class="mini-cal" onclick="registerReset('${which}')">📅 開始できる時刻をカレンダーに追加</button>`;
+      `<br><button class="mini-cal" onclick="registerReset('${which}')">🔔 開始できる時刻をリマインダーに追加</button>`;
   }else if(waiting){
     const last=st.stages[st.stages.length-1];
     const finalRound = stdDone>=total;
     badge.className="badge warn"; badge.textContent="実施中";
     statusEl.className="status-line wait";
     statusEl.innerHTML=`実施中 ／ ${hm(last.releaseTs)} に解除`+(finalRound?`（これで本日完了）`:``)+`<br>`+
-      `<button class="mini-cal" onclick="reRegisterStage('${which}',${st.stages.length-1})">📅 カレンダーに追加</button>`;
+      `<button class="mini-cal" onclick="reRegisterStage('${which}',${st.stages.length-1})">🔔 リマインダーに追加</button>`;
   }else if(st.stages.length===0){
     badge.className="badge ok"; badge.textContent="準備OK";
     statusEl.className="status-line ok"; statusEl.textContent="開始ボタンを押すと記録スタート";
@@ -1857,7 +1823,7 @@ function toast(msg){
 window.addEventListener("resize", ()=>{ renderChart2(); });
 document.addEventListener("visibilitychange", ()=>{ if(!document.hidden){ watch(); render(); syncRoomStats(); } });
 window.addEventListener("focus", ()=>{ watch(); render(); });
-document.getElementById("calToggle").checked = calEnabled;
+document.getElementById("calToggle").checked = remindAuto;
 migrateFollowOpen(); closeOpenStages(); save();
 syncRoomStats();
 watch();
