@@ -421,7 +421,7 @@
    "following": 62478,
    "ts": "2026-09-13 00:00:05",
    "posts": 27,
-   "likesGiven": 42,
+   "likesGiven": 41,
    "likesGivenRough": true
   },
   "2026-09-14": {
@@ -509,7 +509,7 @@
    "following": 38248,
    "ts": "2026-09-24 00:00:00",
    "posts": 1,
-   "likesGiven": 64,
+   "likesGiven": 63,
    "likesGivenRough": true
   },
   "2026-09-25": {
@@ -549,7 +549,7 @@
    "following": 39646,
    "ts": "2026-09-29 00:00:02",
    "posts": 1,
-   "likesGiven": 13,
+   "likesGiven": 12,
    "likesGivenRough": true
   },
   "2026-09-30": {
@@ -557,7 +557,7 @@
    "following": 39739,
    "ts": "2026-09-30 00:00:00",
    "posts": 1,
-   "likesGiven": 41,
+   "likesGiven": 40,
    "likesGivenRough": true
   },
   "2026-10-01": {
@@ -573,7 +573,7 @@
    "following": 40334,
    "ts": "2026-10-02 00:00:01",
    "posts": 40,
-   "likesGiven": 41,
+   "likesGiven": 40,
    "likesGivenRough": true,
    "likesGot": 1052
   },
@@ -582,7 +582,7 @@
    "following": 40900,
    "ts": "2026-10-03 00:00:02",
    "posts": 119,
-   "likesGiven": 50,
+   "likesGiven": 49,
    "likesGivenRough": true,
    "likesGot": 1232
   },
@@ -591,7 +591,7 @@
    "following": 41392,
    "ts": "2026-10-04 00:00:00",
    "posts": 167,
-   "likesGiven": 40,
+   "likesGiven": 38,
    "likesGivenRough": true,
    "likesGot": 1645
   },
@@ -600,7 +600,7 @@
    "following": 42065,
    "ts": "2026-10-05 00:00:00",
    "posts": 165,
-   "likesGiven": 22,
+   "likesGiven": 21,
    "likesGivenRough": true,
    "likesGot": 1426
   },
@@ -618,7 +618,7 @@
    "following": 43127,
    "ts": "2026-10-07 00:00:00",
    "posts": 182,
-   "likesGiven": 26,
+   "likesGiven": 24,
    "likesGivenRough": true,
    "likesGot": 1579
   },
@@ -627,7 +627,7 @@
    "following": 43391,
    "ts": "2026-10-08 00:00:04",
    "posts": 145,
-   "likesGiven": 34,
+   "likesGiven": 32,
    "likesGivenRough": true,
    "likesGot": 1555
   },
@@ -663,7 +663,7 @@
    "following": 44343,
    "ts": "2026-10-12 00:00:02",
    "posts": 1,
-   "likesGiven": 31,
+   "likesGiven": 30,
    "likesGivenRough": true,
    "likesGot": 1063
   },
@@ -672,7 +672,7 @@
    "following": 44738,
    "ts": "2026-10-13 00:00:00",
    "posts": 190,
-   "likesGiven": 51,
+   "likesGiven": 49,
    "likesGivenRough": true,
    "likesGot": 1499
   },
@@ -681,7 +681,7 @@
    "following": 45026,
    "ts": "2026-10-14 00:00:01",
    "posts": 168,
-   "likesGiven": 73,
+   "likesGiven": 72,
    "likesGivenRough": true,
    "likesGot": 1504
   },
@@ -690,7 +690,7 @@
    "following": 45123,
    "ts": "2026-10-15 00:00:00",
    "posts": 1,
-   "likesGiven": 53,
+   "likesGiven": 51,
    "likesGivenRough": true,
    "likesGot": 1249
   },
@@ -699,7 +699,7 @@
    "following": 45615,
    "ts": "2026-10-16 00:00:01",
    "posts": 1,
-   "likesGiven": 59,
+   "likesGiven": 55,
    "likesGivenRough": true,
    "likesGot": 1107
   },
@@ -708,7 +708,7 @@
    "following": 45851,
    "ts": "2026-10-17 00:00:00",
    "posts": 143,
-   "likesGiven": 52,
+   "likesGiven": 48,
    "likesGivenRough": true,
    "likesGot": 1206
   },
@@ -717,7 +717,7 @@
    "following": 46239,
    "ts": "2026-10-18 00:00:04",
    "posts": 1,
-   "likesGiven": 61,
+   "likesGiven": 53,
    "likesGivenRough": true,
    "likesGot": 1106
   },
@@ -726,7 +726,7 @@
    "following": 46597,
    "ts": "2026-10-19 00:00:01",
    "posts": 1,
-   "likesGiven": 58,
+   "likesGiven": 47,
    "likesGivenRough": true,
    "likesGot": 1342
   },
@@ -735,7 +735,7 @@
    "following": 46793,
    "ts": "2026-10-20 00:00:00",
    "posts": 79,
-   "likesGiven": 43,
+   "likesGiven": 35,
    "likesGivenRough": true,
    "likesGot": 1451
   },
@@ -744,7 +744,7 @@
    "following": 47104,
    "ts": "2026-10-21 00:00:02",
    "posts": 1,
-   "likesGiven": 70,
+   "likesGiven": 51,
    "likesGivenRough": true,
    "likesGot": 1241
   },
@@ -760,7 +760,7 @@
    "following": 47392,
    "ts": "2026-10-23 00:00:01",
    "posts": 1,
-   "likesGiven": 119,
+   "likesGiven": 100,
    "likesGivenRough": true,
    "likesGot": 813
   },
@@ -769,7 +769,7 @@
    "following": 47730,
    "ts": "2026-10-24 00:00:01",
    "posts": 1,
-   "likesGiven": 96,
+   "likesGiven": 74,
    "likesGivenRough": true,
    "likesGot": 1116
   },
@@ -778,7 +778,7 @@
    "following": 48313,
    "ts": "2026-10-25 00:00:04",
    "posts": 166,
-   "likesGiven": 103,
+   "likesGiven": 78,
    "likesGivenRough": true,
    "likesGot": 1439
   },
@@ -787,7 +787,7 @@
    "following": 49101,
    "ts": "2026-10-26 00:00:00",
    "posts": 161,
-   "likesGiven": 170,
+   "likesGiven": 119,
    "likesGivenRough": true,
    "likesGot": 1573
   },
@@ -796,7 +796,7 @@
    "following": 49478,
    "ts": "2026-10-27 00:00:00",
    "posts": 1,
-   "likesGiven": 418,
+   "likesGiven": 190,
    "likesGivenRough": true,
    "likesGot": 1369
   },
@@ -805,7 +805,7 @@
    "following": 49963,
    "ts": "2026-10-28 00:00:03",
    "posts": 1,
-   "likesGiven": 54,
+   "likesGiven": 37,
    "likesGivenRough": true,
    "likesGot": 1194
   },
@@ -814,7 +814,7 @@
    "following": 50507,
    "ts": "2026-10-29 00:00:00",
    "posts": 193,
-   "likesGiven": 196,
+   "likesGiven": 114,
    "likesGivenRough": true,
    "likesGot": 663
   },
@@ -823,7 +823,7 @@
    "following": 50945,
    "ts": "2026-10-30 00:00:03",
    "posts": 129,
-   "likesGiven": 39,
+   "likesGiven": 27,
    "likesGivenRough": true,
    "likesGot": 1004
   },
@@ -832,7 +832,7 @@
    "following": 51500,
    "ts": "2026-10-31 00:00:04",
    "posts": 195,
-   "likesGiven": 345,
+   "likesGiven": 217,
    "likesGivenRough": true,
    "likesGot": 1442
   },
@@ -841,7 +841,7 @@
    "following": 52052,
    "ts": "2026-11-01 00:00:04",
    "posts": 101,
-   "likesGiven": 643,
+   "likesGiven": 266,
    "likesGivenRough": true,
    "likesGot": 1288
   },
@@ -1103,19 +1103,14 @@
    "following": 56796,
    "ts": "2026-12-04 00:00:01",
    "posts": 1,
-   "likesGiven": 40,
-   "likesGivenRough": true,
-   "likesGot": 12
+   "likesGiven": 795,
+   "likesGot": 212
   }
  },
  "rival": {
   "id": "1000002164863223",
   "name": "みえ",
   "hours": {
-   "2026-12-01 00": 53348,
-   "2026-12-01 01": 53352,
-   "2026-12-01 02": 53352,
-   "2026-12-01 03": 53352,
    "2026-12-01 04": 53350,
    "2026-12-01 05": 53350,
    "2026-12-01 06": 53350,
@@ -1184,11 +1179,15 @@
    "2026-12-03 21": 53533,
    "2026-12-03 22": 53549,
    "2026-12-03 23": 53557,
-   "2026-12-04 00": 53569
+   "2026-12-04 00": 53569,
+   "2026-12-04 01": 53573,
+   "2026-12-04 02": 53568,
+   "2026-12-04 03": 53568,
+   "2026-12-04 04": 53568
   },
-  "at": "2026-12-04 00:06",
+  "at": "2026-12-04 04:05",
   "yesterdayText": "昨日まで：差 15,232人（1日で 156人縮まった）",
   "closeText": "（1日 −70ずつ縮まり中 → 7/10ごろ追いつく）",
-  "rateText": "1日あたり：自分 +155／みえ +85（直近6.8日）"
+  "rateText": "1日あたり：自分 +153／みえ +83（直近7日）"
  }
 }
