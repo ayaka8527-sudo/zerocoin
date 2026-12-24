@@ -643,7 +643,7 @@
    "following": 43952,
    "ts": "2026-10-10 00:00:00",
    "posts": 1,
-   "likesGiven": 81,
+   "likesGiven": 80,
    "likesGivenRough": true,
    "likesGot": 1163
   },
@@ -767,7 +767,7 @@
    "following": 47730,
    "ts": "2026-10-24 00:00:01",
    "posts": 1,
-   "likesGiven": 37,
+   "likesGiven": 36,
    "likesGivenRough": true,
    "likesGot": 1116
   },
@@ -776,7 +776,7 @@
    "following": 48313,
    "ts": "2026-10-25 00:00:04",
    "posts": 166,
-   "likesGiven": 25,
+   "likesGiven": 24,
    "likesGivenRough": true,
    "likesGot": 1439
   },
@@ -785,7 +785,7 @@
    "following": 49101,
    "ts": "2026-10-26 00:00:00",
    "posts": 161,
-   "likesGiven": 43,
+   "likesGiven": 42,
    "likesGivenRough": true,
    "likesGot": 1573
   },
@@ -794,7 +794,7 @@
    "following": 49478,
    "ts": "2026-10-27 00:00:00",
    "posts": 1,
-   "likesGiven": 65,
+   "likesGiven": 64,
    "likesGivenRough": true,
    "likesGot": 1369
   },
@@ -821,7 +821,7 @@
    "following": 50945,
    "ts": "2026-10-30 00:00:03",
    "posts": 129,
-   "likesGiven": 4,
+   "likesGiven": 3,
    "likesGivenRough": true,
    "likesGot": 1004
   },
@@ -830,7 +830,7 @@
    "following": 51500,
    "ts": "2026-10-31 00:00:04",
    "posts": 195,
-   "likesGiven": 45,
+   "likesGiven": 44,
    "likesGivenRough": true,
    "likesGot": 1442
   },
@@ -839,7 +839,7 @@
    "following": 52052,
    "ts": "2026-11-01 00:00:04",
    "posts": 101,
-   "likesGiven": 35,
+   "likesGiven": 34,
    "likesGivenRough": true,
    "likesGot": 1288
   },
@@ -1269,19 +1269,14 @@
    "following": 68043,
    "ts": "2026-12-25 00:00:01",
    "posts": 1,
-   "likesGiven": 33,
-   "likesGivenRough": true,
-   "likesGot": 8
+   "likesGiven": 785,
+   "likesGot": 115
   }
  },
  "rival": {
   "id": "1000002164863223",
   "name": "みえ",
   "hours": {
-   "2026-12-22 00": 55150,
-   "2026-12-22 01": 55156,
-   "2026-12-22 02": 55155,
-   "2026-12-22 03": 55155,
    "2026-12-22 04": 55156,
    "2026-12-22 05": 55156,
    "2026-12-22 06": 55156,
@@ -1350,11 +1345,15 @@
    "2026-12-24 21": 55588,
    "2026-12-24 22": 55588,
    "2026-12-24 23": 55614,
-   "2026-12-25 00": 55620
+   "2026-12-25 00": 55620,
+   "2026-12-25 01": 55621,
+   "2026-12-25 02": 55621,
+   "2026-12-25 03": 55621,
+   "2026-12-25 04": 55621
   },
-  "at": "2026-12-25 00:06",
+  "at": "2026-12-25 04:05",
   "yesterdayText": "昨日まで：差 13,163人（1日で 157人縮まった）",
   "closeText": "（1日 −27ずつ縮まり中 → 4/26ごろ追いつく）",
-  "rateText": "1日あたり：自分 +186／みえ +159（直近6.9日）"
+  "rateText": "1日あたり：自分 +187／みえ +160（直近6.9日）"
  }
 }
